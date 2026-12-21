@@ -2,7 +2,7 @@
   <img src="assets/CLEAN_logo.png" alt="CLEAN — Document Layer Studio" width="320" />
 </p>
 
-<h1 align="center">CLEAN — Document Layer Studio (v1)</h1>
+<h1 align="center">CLEAN Studio (v1)</h1>
 
 <p align="center">
   Turn noisy, scanned, or degraded documents into crisp, separated layers.<br/>
