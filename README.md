@@ -20,10 +20,10 @@ Powered by <strong>Google's Nano Banana</strong> with local <strong>OpenCV</stro
 
 ## Demo
 
-https://www.google.com/search?q=https://github.com/Kuldeep-Singh01/CLEAN/raw/main/assets/SAMPLE.mp4
+https://github.com/Kuldeep-Singh01/CLEAN/raw/main/assets/SAMPLE.mp4
 
-> *If the video preview doesn't auto-play in your browser, [watch or download assets/SAMPLE.mp4](https://www.google.com/search?q=assets/SAMPLE.mp4).*
-
+> *If the video preview doesn't auto-play in your browser, [watch or download assets/SAMPLE.mp4](assets/SAMPLE.mp4).*
+> 
 ---
 
 ## Important — API Requirement
