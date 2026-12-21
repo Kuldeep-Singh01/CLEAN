@@ -1,20 +1,20 @@
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;./assets/logo.png&quot; alt=&quot;CLEAN — Document Layer Studio&quot; width=&quot;320&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="assets/CLEAN_logo.png" alt="CLEAN — Document Layer Studio" width="320" />
+</p>
 
-&lt;h1 align=&quot;center&quot;&gt;CLEAN — Document Layer Studio (v1)&lt;/h1&gt;
+<h1 align="center">CLEAN — Document Layer Studio (v1)</h1>
 
-&lt;p align=&quot;center&quot;&gt;
-  Turn noisy, scanned, or degraded documents into crisp, separated layers.&lt;br/&gt;
-  Powered by &lt;strong&gt;Google&#39;s Nano Banana&lt;/strong&gt; with local &lt;strong&gt;OpenCV&lt;/strong&gt; &amp;amp; &lt;strong&gt;Pillow&lt;/strong&gt; reconstruction.
-&lt;/p&gt;
+<p align="center">
+  Turn noisy, scanned, or degraded documents into crisp, separated layers.<br/>
+  Powered by <strong>Google's Nano Banana</strong> with local <strong>OpenCV</strong> &amp; <strong>Pillow</strong> reconstruction.
+</p>
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;Version&quot; src=&quot;https://www.google.com/search?q=https://img.shields.io/badge/version-v1.0-111111%3Fstyle%3Dflat-square&quot; /&gt;
-  &lt;img alt=&quot;Python&quot; src=&quot;https://img.shields.io/badge/python-3.10+-111111?style=flat-square&quot; /&gt;
-  &lt;img alt=&quot;Model&quot; src=&quot;https://www.google.com/search?q=https://img.shields.io/badge/Nano%2520Banana-Layer%2520Decomposition-111111%3Fstyle%3Dflat-square&quot; /&gt;
-  &lt;img alt=&quot;Free Version&quot; src=&quot;https://www.google.com/search?q=https://img.shields.io/badge/Free%2520Edition-Coming%2520Soon-555555%3Fstyle%3Dflat-square&quot; /&gt;
-&lt;/p&gt;
+<p align="center">
+  <img alt="Version" src="https://img.shields.io/badge/version-v1.0-111111?style=flat-square" />
+  <img alt="Python" src="https://img.shields.io/badge/python-3.10+-111111?style=flat-square" />
+  <img alt="Model" src="https://img.shields.io/badge/Nano%20Banana-Layer%20Decomposition-111111?style=flat-square" />
+  <img alt="Free Version" src="https://img.shields.io/badge/Free%20Edition-Coming%20Soon-555555?style=flat-square" />
+</p>
 
 ---
 
