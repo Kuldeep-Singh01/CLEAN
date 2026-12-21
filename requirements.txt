@@ -1,0 +1,17 @@
+# CLEAN — Document Layer Studio Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web Server & FastAPI
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+pydantic>=2.0.0
+
+# Google Gemini / Nano Banana SDK
+google-genai>=1.0.0
+
+# Image Processing Pipeline
+opencv-python>=4.10.0
+numpy>=1.26.0
+Pillow>=10.4.0
+pillow-avif-plugin>=1.4.6
