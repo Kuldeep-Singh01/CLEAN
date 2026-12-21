@@ -1,20 +1,30 @@
 <p align="center">
-  <img src="assets/CLEAN_logo.png" alt="CLEAN — Document Layer Studio" width="320" />
+<img src="assets/CLEAN_logo.png" alt="CLEAN — Document Layer Studio" width="320" />
 </p>
 
 <h1 align="center">CLEAN Studio (v1)</h1>
 
 <p align="center">
-  Turn noisy, scanned, or degraded documents into crisp, separated layers.<br/>
-  Powered by <strong>Google's Nano Banana</strong> with local <strong>OpenCV</strong> &amp; <strong>Pillow</strong> reconstruction.
+Turn noisy, scanned, or degraded documents into crisp, separated layers.<br/>
+Powered by <strong>Google's Nano Banana</strong> with local <strong>OpenCV</strong> &amp; <strong>Pillow</strong> reconstruction.
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-v1.0-111111?style=flat-square" />
-  <img alt="Python" src="https://img.shields.io/badge/python-3.10+-111111?style=flat-square" />
-  <img alt="Model" src="https://img.shields.io/badge/Nano%20Banana-Layer%20Decomposition-111111?style=flat-square" />
-  <img alt="Free Version" src="https://img.shields.io/badge/Free%20Edition-Coming%20Soon-555555?style=flat-square" />
+<img alt="Version" src="https://img.shields.io/badge/version-v1.0-111111?style=flat-square" />
+<img alt="Python" src="https://img.shields.io/badge/python-3.10+-111111?style=flat-square" />
+<img alt="Model" src="https://img.shields.io/badge/Nano%20Banana-Layer%20Decomposition-111111?style=flat-square" />
+<img alt="Free Version" src="https://img.shields.io/badge/Free%20Edition-Coming%20Soon-555555?style=flat-square" />
 </p>
+
+
+---
+
+## Demo
+
+<p align="center">
+<img src="assets/SAMPLE.gif" alt="CLEAN Studio Demo" width="100%" />
+</p>
+
 ---
 
 ## Important — API Requirement
@@ -125,5 +135,5 @@ pillow-avif-plugin>=1.4.6
 ---
 
 <p align="center">
-  Built by <strong>Kuldeep Singh</strong> · CLEAN v1
+Built by <strong>Kuldeep Singh</strong> · CLEAN v1
 </p>
