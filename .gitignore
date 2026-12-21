@@ -1,0 +1,9 @@
+﻿clean_studio.db
+clean_studio.db-wal
+clean_studio.db-shm
+storage/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
