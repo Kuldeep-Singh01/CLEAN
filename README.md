@@ -125,6 +125,6 @@ pillow-avif-plugin>=1.4.6
 
 ---
 
-&lt;p align=&quot;center&quot;&gt;
-  Built by &lt;strong&gt;Kuldeep Singh&lt;/strong&gt; · CLEAN v1
-&lt;/p&gt;
+<p align="center">
+  Built by <strong>Kuldeep Singh</strong> · CLEAN v1
+</p>
